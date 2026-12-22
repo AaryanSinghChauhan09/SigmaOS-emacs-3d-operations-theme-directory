@@ -4,7 +4,7 @@ Emacs 3D operations theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-operations-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
