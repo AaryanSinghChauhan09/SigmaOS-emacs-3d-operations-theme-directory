@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-operations-theme-directory Component Wiki
 
-Emacs 3D operations theme directory
+Emacs 3D operations theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
